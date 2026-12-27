@@ -23,6 +23,14 @@ margin:10px
     flex-direction: column;
 }
 
+.side_by_side{
+    display:flex
+}
+
+.image_container{
+    margin:10px
+}
+
 .pfp{
     max-width: 250px;
     align-self: center;
