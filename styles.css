@@ -1,0 +1,29 @@
+/* .skyline_wrapper{
+    mix-blend-mode: screen;
+    display:inline-block;
+    background-image: linear-gradient(to bottom, #4b85d6, rgb(255, 59, 59));
+}
+
+.skyline{
+    mix-blend-mode: screen;
+} */
+
+.header{
+    display:flex;
+    flex-direction: row;
+    background-color:#6fabff
+}
+
+.page_link{
+margin:10px
+}
+
+.main_body{
+    display:flex;
+    flex-direction: column;
+}
+
+.pfp{
+    max-width: 250px;
+    align-self: center;
+}
