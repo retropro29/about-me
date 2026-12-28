@@ -11,8 +11,10 @@
 /* index.html */
 /* ----------------------------------------------------- */
 
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap');
+
 body{
-    padding:15px
+    font-family: 'Nunito', sans-serif;
 }
 
 .main_body{
@@ -21,38 +23,50 @@ body{
 }
 
 .intro_text{
+    margin:25px 25px;
+    line-height: 0.7;
+}
+
+.large_text{
     font-size: 80px;
     font-weight: bold;
-    margin:25px 25px;
 }
 
 .intro_name{
     color:rgb(95, 95, 202);
+    line-height: 0.45;
+}
+
+.intro_subtext{
+    font-size: 20px;
+    margin:25px 25px;
+    color:rgb(131, 131, 182)
 }
 
 .side_by_side{
     display:flex;
-    margin:5px 0;
+    justify-content: space-between;
+    align-items: center;
+    margin:10px 0;
 }
 
-.text_container{
-    margin:auto 100px auto 100px
-}
 
 .image_container{
     padding:50px 75px;
     background-color: lavender;
     justify-self: flex-end;
+    border-radius: 10px;
 }
 
 .toolkit_container{
-    margin:auto 150px;
+    margin:auto 10px;
     background-color: lavenderblush;
     border-radius: 5px;
 }
 
 .toolkit_title{
     margin-left: 25px;
+    font-family: 'DM Serif Display', serif;
 }
 
 .toolkit{

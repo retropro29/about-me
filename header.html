@@ -2,25 +2,65 @@
 <html lang = "en">
     <head>
         <style>
-            .header{
-                display:flex;
+            .header {
+                display: flex;
                 flex-direction: row;
-                background-color:#6fabff
+                justify-content: space-between;
+                align-items: center;
+
+                background-color: #6fabff;
+                padding: 10px 20px;
+                border-radius: 8px;
             }
 
-            .page_link{
-                margin:10px
+            .username {
+                margin: 0;
+                font-family: 'DM Serif Display', serif;
+                font-size: 24px;
+                font-weight: 900;
+                color: white;
+            }
+
+            .page_link_container {
+                display: flex;
+                flex-direction: row;
+                align-items: center;
+                gap: 25px;
+            }
+
+            .page_link {
+                margin: 0;
+            }
+
+            .page_link p {
+                margin: 0;
+            }
+
+            .page_link a {
+                font-family: 'Nunito', sans-serif;
+                font-weight: 700;
+                color: white;
+                text-decoration: none;
+            }
+
+            .page_link a:hover {
+                text-decoration: underline;
             }
         </style>
         <meta charset = "UTF-8">
     </head>
     <body>
         <div class = "header">
-            <div class = "page_link">
-                <a href = "index.html">About me</a>
+            <div class = "username">
+                <span>Retropro29</span>
             </div>
-            <div class = "page_link">
-                <a href = "myProjects.html">My projects</a>
+            <div class = "page_link_container">
+                <div class = "page_link">
+                    <p><a href = "index.html">About me</a></p>
+                </div>
+                <div class = "page_link">
+                    <p><a href = "myProjects.html">My projects</a></p>
+                </div>
             </div>
         </div>
     </body>
