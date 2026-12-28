@@ -8,14 +8,11 @@
     mix-blend-mode: screen;
 } */
 
-.header{
-    display:flex;
-    flex-direction: row;
-    background-color:#6fabff
-}
+/* index.html */
+/* ----------------------------------------------------- */
 
-.page_link{
-    margin:10px
+body{
+    padding:15px
 }
 
 .main_body{
@@ -23,15 +20,74 @@
     flex-direction: column;
 }
 
+.intro_text{
+    font-size: 80px;
+    font-weight: bold;
+    margin:25px 25px;
+}
+
+.intro_name{
+    color:rgb(95, 95, 202);
+}
+
 .side_by_side{
-    display:flex
+    display:flex;
+    margin:5px 0;
+}
+
+.text_container{
+    margin:auto 100px auto 100px
 }
 
 .image_container{
-    margin:10px
+    padding:50px 75px;
+    background-color: lavender;
+    justify-self: flex-end;
+}
+
+.toolkit_container{
+    margin:auto 150px;
+    background-color: lavenderblush;
+    border-radius: 5px;
+}
+
+.toolkit_title{
+    margin-left: 25px;
+}
+
+.toolkit{
+    display:flex;
+    align-items:center;
+    list-style-type:none;
+}
+
+.toolkit_list{
+    margin: 5px;
+    padding:5px;
+    background-color: white;
+    border-radius: 2px;
+    border:1px solid rgb(151, 151, 244);
 }
 
 .pfp{
     max-width: 250px;
     align-self: center;
+}
+
+/* myProject.html */
+/* ----------------------------------------------------- */
+.project{
+    background-color: #ffebcd;
+    padding:25px;
+    border-radius: 5px;
+    display:flex;
+}
+
+.project_image{
+    height:75px;
+    margin:0 10px;
+}
+
+.project_text{
+    align-self:center;
 }
