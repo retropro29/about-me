@@ -24,7 +24,7 @@
     --image-container-bg: #e6e6fa;
 }
 
-/* Dark Theme Overrides */
+/* Dark Theme*/
 body.dark-mode {
     --bg-color: #171625;
     --highlight-color: #b4a5ff;
@@ -42,7 +42,7 @@ body.dark-mode {
 body{
     font-family: 'Nunito', sans-serif;
     background-color:var(--bg-color);
-    color: var(--text-color)
+    color: var(--text-color);
 }
 
 .main_body{
@@ -78,6 +78,13 @@ body{
     margin:10px 0;
 }
 
+.sparkle {
+  position: absolute;
+  width: 55px;
+  top: 230px;
+  right: 1040px;
+  z-index: 1;
+}
 
 .image_container{
     padding:50px 75px;
@@ -111,6 +118,10 @@ body{
     border:1px solid var(--highlight-color);
 }
 
+.toolkit_list:hover {
+    transform:scale(1.1)
+}
+
 .pfp{
     max-width: 250px;
     align-self: center;
@@ -128,13 +139,17 @@ body{
 }
 
 .project{
-    background-color: #ffebcd;
+    background-color: var(--image-container-bg);
     padding:5px;
     border-radius: 5px;
     display:flex;
     flex-direction: column;
     align-items: center;
     gap: 15px;
+}
+
+.project:hover {
+    transform:scale(1.02)
 }
 
 .project_image {
