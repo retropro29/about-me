@@ -24,7 +24,7 @@
     --image-container-bg: #e6e6fa;
 }
 
-/* Dark Theme Overrides */
+/* Dark Theme*/
 body.dark-mode {
     --bg-color: #171625;
     --highlight-color: #b4a5ff;
@@ -109,6 +109,10 @@ body{
     background-color: var(--bg-color);
     border-radius: 2px;
     border:1px solid var(--highlight-color);
+}
+
+.toolkit_list:hover {
+    transform:scale(1.1)
 }
 
 .pfp{
