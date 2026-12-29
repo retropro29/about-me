@@ -10,11 +10,39 @@
 
 /* index.html */
 /* ----------------------------------------------------- */
-
 @import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap');
+
+/* Default theme */
+:root {
+    --bg-color: #ffffff;
+    --highlight-color: #5f5fca;
+    --subtext-color: #8383b6;
+    --text-color: #000000;
+    --header-color:#6fabff;
+    --header-text-color: #ffffff;
+    --toolkit-background: #fff0f5;
+    --image-container-bg: #e6e6fa;
+}
+
+/* Dark Theme Overrides */
+body.dark-mode {
+    --bg-color: #171625;
+    --highlight-color: #b4a5ff;
+    --subtext-color: #aaa5c5;
+    --text-color: #f4f0ff;
+    --header-color: #29263d;
+    --header-text-color: #eeeaff;
+    --toolkit-background: #252238;
+    --image-container-bg: #302b49;
+}
+
+/* index.html */
+/* ----------------------------------------------------- */
 
 body{
     font-family: 'Nunito', sans-serif;
+    background-color:var(--bg-color);
+    color: var(--text-color)
 }
 
 .main_body{
@@ -33,14 +61,14 @@ body{
 }
 
 .intro_name{
-    color:rgb(95, 95, 202);
+    color: var(--highlight-color);
     line-height: 0.45;
 }
 
 .intro_subtext{
     font-size: 20px;
     margin:25px 25px;
-    color:rgb(131, 131, 182)
+    color: var(--subtext-color);
 }
 
 .side_by_side{
@@ -53,14 +81,14 @@ body{
 
 .image_container{
     padding:50px 75px;
-    background-color: lavender;
+    background-color: var(--image-container-bg);
     justify-self: flex-end;
     border-radius: 10px;
 }
 
 .toolkit_container{
     margin:auto 10px;
-    background-color: lavenderblush;
+    background-color: var(--toolkit-background);
     border-radius: 5px;
 }
 
@@ -78,9 +106,9 @@ body{
 .toolkit_list{
     margin: 5px;
     padding:5px;
-    background-color: white;
+    background-color: var(--bg-color);
     border-radius: 2px;
-    border:1px solid rgb(151, 151, 244);
+    border:1px solid var(--highlight-color);
 }
 
 .pfp{
@@ -90,16 +118,31 @@ body{
 
 /* myProject.html */
 /* ----------------------------------------------------- */
-.project{
-    background-color: #ffebcd;
-    padding:25px;
-    border-radius: 5px;
-    display:flex;
+.my_projects{
+    text-align: center;
 }
 
-.project_image{
-    height:75px;
-    margin:0 10px;
+.project_grid{
+    display:grid;
+    grid-template-columns: 33% 33% 33%;
+}
+
+.project{
+    background-color: #ffebcd;
+    padding:5px;
+    border-radius: 5px;
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.project_image {
+    width: 100%;
+    max-width: 250px;
+    height: 150px;
+    border-radius: 5px;
+    object-fit: cover;
 }
 
 .project_text{

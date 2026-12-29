@@ -8,17 +8,22 @@
                 justify-content: space-between;
                 align-items: center;
 
-                background-color: #6fabff;
+                background-color: var(--header-color);
                 padding: 10px 20px;
                 border-radius: 8px;
             }
 
             .username {
                 margin: 0;
+                padding: 0;
+                border: none;
+                background: none;
+                cursor: pointer;
+
                 font-family: 'DM Serif Display', serif;
                 font-size: 24px;
                 font-weight: 900;
-                color: white;
+                color: var(--header-text-color);
             }
 
             .page_link_container {
@@ -32,14 +37,11 @@
                 margin: 0;
             }
 
-            .page_link p {
-                margin: 0;
-            }
-
             .page_link a {
+                margin: 0;
                 font-family: 'Nunito', sans-serif;
                 font-weight: 700;
-                color: white;
+                color: var(--header-text-color);
                 text-decoration: none;
             }
 
@@ -52,7 +54,7 @@
     <body>
         <div class = "header">
             <div class = "username">
-                <span>Retropro29</span>
+                <button class="username" type="button">Retropro29</button>
             </div>
             <div class = "page_link_container">
                 <div class = "page_link">
