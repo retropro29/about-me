@@ -83,7 +83,7 @@ body{
     width: fit-content;
 }
 
-.sparkle {
+.sparkle_one {
     position: absolute;
     width: 55px;
 
@@ -100,11 +100,39 @@ body{
     border-radius: 10px;
 }
 
-.image_container svg {
+.image_container svg{
     position: absolute;
+}
+
+.image_container_border {
     inset: 0;
     width: 100%;
     height: 100%;
+    pointer-events: none;
+}
+
+.flower_one{
+    right:10%;
+    top: 5%;
+    width: 50px;
+}
+
+.flower_two{
+    right:80%;
+    top: 0%;
+    width: 40px;
+}
+
+.sparkle_two {
+    width: 30px;
+
+    right: 85%;
+    top: 45%;
+    transform: translateY(-50%);
+}
+
+.image_container svg {
+    position: absolute;
     pointer-events: none;
 }
 
