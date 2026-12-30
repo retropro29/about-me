@@ -78,19 +78,34 @@ body{
     margin:10px 0;
 }
 
-.sparkle {
-  position: absolute;
-  width: 55px;
-  top: 230px;
-  right: 1040px;
-  z-index: 1;
+.username_container {
+    position: relative;
+    width: fit-content;
 }
 
-.image_container{
-    padding:50px 75px;
+.sparkle {
+    position: absolute;
+    width: 55px;
+
+    left: calc(100% - 4px);
+    top: 0%;
+    transform: translateY(-50%);
+}
+
+.image_container {
+    position: relative;
+    padding: 50px 75px;
     background-color: var(--image-container-bg);
     justify-self: flex-end;
     border-radius: 10px;
+}
+
+.image_container svg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
 }
 
 .toolkit_container{
