@@ -66,7 +66,6 @@
                     L -45 -90
                 " 
                 
-                stroke="#d4caff" 
                 stroke-width="2" 
                 vector-effect="non-scaling-stroke"
                 fill="none" />
@@ -103,14 +102,10 @@
 
     <!-- Main flower on top -->
     <use href="#main_flower"
-         fill="#d4caff"
-         stroke="#A18BD9"
          stroke-width="2"/>
 
     <circle
         r="20"
-        fill="#d4caff"
-        stroke="#A18BD9"
         stroke-width="2"
     />
          

@@ -12,7 +12,7 @@
 /* ----------------------------------------------------- */
 @import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap');
 
-/* Default theme */
+/* Light/default theme */
 :root {
     --bg-color: #ffffff;
     --highlight-color: #5f5fca;
@@ -22,6 +22,11 @@
     --header-text-color: #ffffff;
     --toolkit-background: #fff0f5;
     --image-container-bg: #e6e6fa;
+    --sparkle-color-one: #b4a5ff;
+    --sparkle-color-two: #d4caff;
+    --image-border-color: #d4caff;
+    --flower-fill-color: #d4caff;
+    --flower-stroke-color: #A18BD9;
 }
 
 /* Dark Theme*/
@@ -34,6 +39,23 @@ body.dark-mode {
     --header-text-color: #eeeaff;
     --toolkit-background: #252238;
     --image-container-bg: #302b49;
+    --sparkle-color-one: #8065d8;
+    --sparkle-color-two: #b09ae8;
+    --image-border-color: #aaa0d9;
+    --flower-fill-color: #a99bd8;
+    --flower-stroke-color: #d0c4f5;
+}
+
+/* svg logic  */
+/* ----------------------------------------------------- */
+
+.image_container_border{
+    stroke: var(--image-border-color);
+}
+
+.flower{
+    fill: var(--flower-fill-color);
+    stroke: var(--flower-stroke-color);
 }
 
 /* index.html */
