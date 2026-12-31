@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<!-- Made withh help from tutorial by dcode -->
+<html lang = "en">
+    <head>
+        <title>???</title>
+        <meta charset = "UTF-8">
+        <style>
+            .text{
+                font-size: 50px;
+                font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+                width: fit-content;
+                padding-right: 10px;
+                overflow: hidden;
+                white-space: nowrap;
+                border-right: .05em solid black;
+                animation: blink 1.5s step-end infinite;
+            }
+
+            @keyframes blink{
+                from,
+                to{
+                    border-color:transparent;
+                }
+                50%{
+                    border-color:black
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <div class = "text_one"></div>
+        <div class = "text_two"></div>
+
+        <script>
+            const divOne = document.querySelector(".text_one");
+            const divTwo = document.querySelector(".text_two");
+            const textOne = "Why are you here..."
+            const textTwo = "who are you"
+
+            function textTypingEffect(element, text, i = 0){
+
+                var this_element = element;
+                var this_text = text;
+
+                element.textContent += text[i];
+
+                if (i === text.length - 1) {
+                    return
+                }
+
+                setTimeout(() => textTypingEffect(this_element, this_text, i + 1), 50)
+            }
+
+
+            // TODO: Run sequentially
+                 textTypingEffect(divOne, textOne);
+                //  textTypingEffect(divTwo, textTwo);
+
+            runInSequence();
+        </script>
+    </body>
+</html>
